@@ -2,4 +2,9 @@
 .DS_Store
 links*
 fulldump*
+isbn*
+*.zip
+*.xml
+marcxml_extract_tmp/*
+
 
